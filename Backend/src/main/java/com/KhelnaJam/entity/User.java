@@ -27,6 +27,14 @@ public class User implements UserDetails {
 
     private String password;
 
+<<<<<<< Updated upstream
+=======
+    private String phone;
+
+    @Column(columnDefinition = "MEDIUMTEXT")
+    private String avatarUrl;
+
+>>>>>>> Stashed changes
     @Enumerated(EnumType.STRING)
     private Role role;
 
